@@ -40,6 +40,6 @@ Independently researched internal game code/data structures, scripted (Squirrel 
 ---
 
 ### Connect
-- **Email:** 123eobitten@gmail.com
+- **Email:** viquy16@gmail.com
 - **Location:** Hanoi, Vietnam
 - **All Mods:** [Nexus Mods Author Page](https://www.nexusmods.com/games/battlebrothers/mods?author=quydeptrai)
